@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2256-minimum-average-difference) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2301-match-substring-after-replacement](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2301-match-substring-after-replacement) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2542-maximum-subsequence-score](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2542-maximum-subsequence-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2301-match-substring-after-replacement](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2301-match-substring-after-replacement) |
 | [2336-smallest-number-in-infinite-set](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2336-smallest-number-in-infinite-set) |
 | [2747-count-zero-request-servers](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/1544-make-the-string-great) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
@@ -715,6 +718,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1408-string-matching-in-an-array](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/1408-string-matching-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2301-match-substring-after-replacement) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
