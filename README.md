@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Shalu0766/leetcode-solutions_java/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
